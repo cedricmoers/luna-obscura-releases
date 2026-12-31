@@ -1,14 +1,14 @@
 {
   "name": "Luna Obscura",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "home_assistant_domain": "esphome",
   "builds": [
     {
       "chipFamily": "ESP8266",
       "ota": {
-        "path": "luna-obscura-0.9.5.bin",
-        "md5": "356b45e26f7be325cb862078367ad70d",
-        "summary": "Luna Obscura 0.9.5"
+        "path": "luna-obscura-0.9.6.bin",
+        "md5": "5d6c8bb4cec45f3020759aab6398887f",
+        "summary": "Luna Obscura 0.9.6"
       }
     }
   ]
